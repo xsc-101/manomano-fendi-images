@@ -1,0 +1,1 @@
+# manomano-fendi-images
